@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: aqua;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: 
+    'h'
+    'm'
+    ;
+}
+
+.header {
+grid-area: h;
+background-color: lightgray;
+height: 100px;
+}
+
+.main {
+grid-area: m;
+background-color: greenyellow;
+}

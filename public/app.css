@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: Black;
+    background-color: white;
+    border: 1px solid black;
+    padding: 8px 16px;
+}
+
+body{
+    height: 100vh;
+    background-color: aqua;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 80px auto;
+    grid-template-areas: 
+    'h'
+    'm'
+    ;
+}
+
+.header {
+grid-area: h;
+background-color: lightgray;
+display: flex;
+justify-content: center;
+
+}
+
+.header ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap : 10px;
+}
+
+.main {
+grid-area: m;
+background-color: greenyellow;
+}
